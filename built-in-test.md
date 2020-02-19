@@ -38,3 +38,14 @@ test [!] expr
 | -s | Returns true if file exists, and is not empty. |
 | -S | Returns true if file is a socket. |
 | -u | Returns true if file has the setuid bit set. |
+| -w | Returns true if the user running test has write permission to file. |
+| -x | Returns true if file is executable by the user running test. |
+| -z | Returns true if string string is empty, i.e. "". |
+| string1 = string2 | Returns true if string1 and string2 are equal. |
+| string1 != string2 | Returns true if string1 and string2 are not equal. |
+| ! expr | Returns true if and only if the expression expr is null. |
+| arg1 -eq arg2 | true if argument arg1 equals arg2. |
+| arg1 -ne arg2 | true if argument arg1 is not equal to arg2. |
+| arg1 -lt arg2 | true if numeric value arg1 is less than arg2. |
+| arg1 -le arg2 | true if numeric value arg1 is less than or equal to arg2. |
+| arg1 -ge arg2 | true if numeric value arg1 is greater than or equal to arg2 |
