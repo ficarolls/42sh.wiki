@@ -17,6 +17,13 @@ If -e is in effect, the following sequences are recognized
 
 |        |        |
 | ------ | ------ |
-| -e | Enable interpretation of backslash escapes |
-| -E | Disable interpretation of backslash escapes (default) |
-| -n | Do not output the trailing newline |
+| \0NNN | the character whose ASCII code is NNN (octal) |
+| \\ | backslash |
+| \a | alert (BEL) |
+| \b | backspace |
+| \c | suppress trailing newline |
+| \f | form feed |
+| \n | new line |
+| \r | carriage return |
+| \t | horizontal tab |
+| \v | vertical tab |
