@@ -16,17 +16,11 @@ This project is about writing UNIX shell.
 <details>
 <summary> ◦ Redirection and aggregation operators.</summary>
 ∗ >
-
 ∗ >>
-
 ∗ <
-
 ∗ <<
-
 ∗ >&
-
 ∗ <&
-
 </details>
 
 **◦** pipe |
