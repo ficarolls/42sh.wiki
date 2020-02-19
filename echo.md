@@ -27,3 +27,4 @@ If -e is in effect, the following sequences are recognized
 | \r | carriage return |
 | \t | horizontal tab |
 | \v | vertical tab |
+| \xNN | the character whose ASCII code is NN (hex) |
