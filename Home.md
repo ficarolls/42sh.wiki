@@ -4,5 +4,5 @@ Welcome to the 42sh wiki!
 
 <details>
 <summary>built-ins</summary>
-          [test](https://github.com/fica99/42sh/wiki/built-in-test)
+[test](https://github.com/fica99/42sh/wiki/built-in-test)
 </details>
