@@ -112,3 +112,5 @@ This project is about writing UNIX shell.
 **◦** Monitoring of all signals
 
 **◦** Complete management of the history
+
+## Shortcuts
