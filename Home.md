@@ -14,6 +14,10 @@ This project is about writing UNIX shell.
 
 **◦** Full edition of commands line
 
+**◦** Inhibitors ” (double quote), ’ (simple quote) and \
+
+**◦** Pattern matching (globing): *, ?, [], ! and the caracters intervals with \ (backslash)
+
 **◦** Pipe |
 
 **◦** Separators ;
