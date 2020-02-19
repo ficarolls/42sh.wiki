@@ -24,7 +24,7 @@ test [!] expr
 ```
 
 ### Options
-
+|        |        |
 | ------ | ------ |
 | Dropbox | [plugins/dropbox/README.md][PlDb] |
 | GitHub | [plugins/github/README.md][PlGh] |
