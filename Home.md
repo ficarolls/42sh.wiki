@@ -18,6 +18,17 @@ This project is about writing UNIX shell.
 
 **◦** Pattern matching (globing): *, ?, [], ! and the caracters intervals with \ (backslash)
 
+<details>
+<summary> ◦ Expansions</summary>
+
+> ~
+
+> ${}
+
+> ${?}
+
+</details>
+
 **◦** Pipe |
 
 **◦** Separators ;
