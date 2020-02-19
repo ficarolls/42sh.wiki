@@ -27,8 +27,8 @@ This project is about writing UNIX shell.
 
 > ${?}
 
-> <details>
-<summary> ◦ Expansions</summary>
+<details>
+<summary> ◦ Arithmetic</summary>
 
 > ++ --
 
