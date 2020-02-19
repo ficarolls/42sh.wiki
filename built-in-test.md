@@ -1,3 +1,3 @@
  built-in test provides no output, but **returns** an exit status of **0** for "true" (test successful) and **1** for "false" (test failed).
 
-![](//placehold.it/150x100)
+![](https://cs8.pikabu.ru/post_img/2016/02/04/7/145458292112119207.jpg)
