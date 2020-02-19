@@ -23,7 +23,7 @@ This project is about writing UNIX shell.
 
 >  \>
 
-> >>
+> \>>
 
 > <
 
