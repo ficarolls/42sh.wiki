@@ -29,7 +29,7 @@ This project is about writing UNIX shell.
 
 **◦** pipe |
 
-**◦**separators ;
+**◦** separators ;
 
 <details>
 <summary>built-ins</summary>
