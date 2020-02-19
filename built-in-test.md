@@ -25,7 +25,6 @@ test [!] expr
 
 ### Options
 
-| Option | README |
 | ------ | ------ |
 | Dropbox | [plugins/dropbox/README.md][PlDb] |
 | GitHub | [plugins/github/README.md][PlGh] |
