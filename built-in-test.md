@@ -32,3 +32,9 @@ test [!] expr
 | -e | Returns true if file exists. |
 | -f | Returns true if file exists, and is a regular file. |
 | -g | Returns true if file has the setgid bit set. |
+| -L | Returns true if file is a symbolic link. |
+| -p | Returns true if the file is a named pipe. |
+| -r | Returns true if file is readable by the user running test. |
+| -s | Returns true if file exists, and is not empty. |
+| -S | Returns true if file is a socket. |
+| -u | Returns true if file has the setuid bit set. |
