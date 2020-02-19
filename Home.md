@@ -14,9 +14,9 @@ This project is about writing UNIX shell.
 
 **◦** Full edition of commands line
 
-**◦** pipe |
+**◦** Pipe |
 
-**◦** separators ;
+**◦** Separators ;
 
 <details>
 <summary> ◦ Redirection and aggregation operators.</summary>
