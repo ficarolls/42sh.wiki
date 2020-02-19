@@ -6,3 +6,7 @@
 ```
 test [-b] [-c] [-d] [-e] [-f] [-g] [-L] [-p] [-r] [-s] [-S] [-u] [-w] [-x] file
 ```
+
+```
+test [-z] string
+```
