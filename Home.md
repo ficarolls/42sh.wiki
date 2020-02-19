@@ -6,15 +6,15 @@ This project is about writing UNIX shell.
 
 ## Functionality
 
-◦ Prompt display.
+**◦** Prompt display.
 
-◦ Run commands with their parameters and PATH monitoring.
+**◦** Run commands with their parameters and PATH monitoring.
 
-◦ Error monitoring, without using erno, and return values of commands.
+**◦** Error monitoring, without using erno, and return values of commands.
 
-◦ Full edition of commands line
+**◦** Full edition of commands line
 
-◦ Redirection and aggregation operators.
+**◦** Redirection and aggregation operators.
   ∗ >
 
   ∗ >>
@@ -27,9 +27,9 @@ This project is about writing UNIX shell.
 
   ∗ <&
 
-◦ pipe |
+**◦** pipe |
 
-◦ separators ;
+**◦**separators ;
 
 <details>
 <summary>built-ins</summary>
