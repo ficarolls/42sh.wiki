@@ -4,6 +4,5 @@ Welcome to the 42sh wiki!
 
 <details>
 <summary>built-ins</summary>
-[test](https://github.com/fica99/42sh/wiki/built-in-test)
-![](//placehold.it/150x100)
+[![N|Solid](https://cs8.pikabu.ru/post_img/2016/02/04/7/145458292112119207.jpg)](https://www.gnu.org/software/termutils/manual/termcap-1.3/html_mono/termcap.html#IDX116)
 </details>
