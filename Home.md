@@ -14,7 +14,7 @@ This project is about writing UNIX shell.
 
 **◦** Full edition of commands line
 <details>
-<summary>**◦** Redirection and aggregation operators.</summary>
+<summary> ◦ Redirection and aggregation operators.</summary>
 ∗ >
 </details>
 
