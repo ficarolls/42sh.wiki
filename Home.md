@@ -5,8 +5,6 @@ Welcome to the 42sh wiki!
 This project is about writing UNIX shell.
 
 ## Functionality
-***
-
 
 <details>
 <summary>built-ins</summary>
