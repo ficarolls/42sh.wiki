@@ -47,6 +47,10 @@ This project is about writing UNIX shell.
 
 > type
 
+> set
+
+> unset
+
 </details>
 
 <details>
