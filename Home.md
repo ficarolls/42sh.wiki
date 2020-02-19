@@ -70,3 +70,5 @@ This project is about writing UNIX shell.
 > &
 
 </details>
+
+**◦** Monitoring of all signals
