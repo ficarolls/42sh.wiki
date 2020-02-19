@@ -35,7 +35,7 @@ This project is about writing UNIX shell.
 **◦** separators ;
 
 <details>
-<summary>built-ins</summary>
+<summary> ◦ built-ins</summary>
 
 
 > cd
@@ -47,3 +47,5 @@ This project is about writing UNIX shell.
 > type
 
 </details>
+
+**◦**  Logical operators
