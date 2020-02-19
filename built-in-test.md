@@ -14,3 +14,11 @@ test [-z] string
 ```
 test string1 {= | != } string2
 ```
+
+```
+test arg1 {-eq | -ne | -lt | -le | -ge} arg2
+```
+
+```
+test [!] expr
+```
