@@ -85,6 +85,10 @@ This project is about writing UNIX shell.
 
 > fc
 
+> alias
+
+> unalias
+
 </details>
 
 <details>
