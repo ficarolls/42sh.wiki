@@ -113,4 +113,8 @@ This project is about writing UNIX shell.
 
 **◦** Complete management of the history
 
+**◦** Contextual dynamic completion
+
+**◦** The two editing modes of the Vi and Readline command line
+
 ## Shortcuts
