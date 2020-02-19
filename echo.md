@@ -9,6 +9,6 @@ echo [-e] [-E] [-n] args
 ### Options
 |        |        |
 | ------ | ------ |
-| -b | Returns true if file is "block-special". |
-| -c | Returns true if file is "character-special." |
-| -d | Returns true if file is a directory. |
+| -e | Enable interpretation of backslash escapes |
+| -E | Disable interpretation of backslash escapes (default) |
+| -n | Do not output the trailing newline |
