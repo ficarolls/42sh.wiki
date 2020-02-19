@@ -57,3 +57,16 @@ This project is about writing UNIX shell.
 > ||
 
 </details>
+
+<details>
+<summary> ◦ Job control monitoring</summary>
+
+> jobs
+
+> fg
+
+> bg
+
+> &
+
+</details>
