@@ -4,5 +4,5 @@ Welcome to the 42sh wiki!
 
 <details>
 <summary>built-ins</summary>
-> test
+>                     test
 </details>
