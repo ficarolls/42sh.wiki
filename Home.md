@@ -13,6 +13,11 @@ This project is about writing UNIX shell.
 **◦** Error monitoring, without using erno, and return values of commands.
 
 **◦** Full edition of commands line
+
+**◦** pipe |
+
+**◦** separators ;
+
 <details>
 <summary> ◦ Redirection and aggregation operators.</summary>
 
@@ -29,10 +34,6 @@ This project is about writing UNIX shell.
 > <&
 
 </details>
-
-**◦** pipe |
-
-**◦** separators ;
 
 <details>
 <summary> ◦ built-ins</summary>
