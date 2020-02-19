@@ -26,7 +26,7 @@ test [!] expr
 ### Options
 |        |        |
 | ------ | ------ |
-| -a | Returns true if file exists. Does the same thing as -e. |
+| -b | Returns true if file is "block-special". |
 | GitHub | [plugins/github/README.md][PlGh] |
 | Google Drive | [plugins/googledrive/README.md][PlGd] |
 | OneDrive | [plugins/onedrive/README.md][PlOd] |
