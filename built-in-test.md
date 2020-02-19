@@ -27,8 +27,8 @@ test [!] expr
 |        |        |
 | ------ | ------ |
 | -b | Returns true if file is "block-special". |
-| GitHub | [plugins/github/README.md][PlGh] |
-| Google Drive | [plugins/googledrive/README.md][PlGd] |
-| OneDrive | [plugins/onedrive/README.md][PlOd] |
-| Medium | [plugins/medium/README.md][PlMe] |
-| Google Analytics | [plugins/googleanalytics/README.md][PlGa] |
+| -c | Returns true if file is "character-special." |
+| -d | Returns true if file is a directory. |
+| -e | Returns true if file exists. |
+| -f | Returns true if file exists, and is a regular file. |
+| -g | Returns true if file has the setgid bit set. |
