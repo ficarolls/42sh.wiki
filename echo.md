@@ -15,6 +15,7 @@ echo [-e] [-E] [-n] args
 
 If -e is in effect, the following sequences are recognized
 
+|        |        |
 | ------ | ------ |
 | -e | Enable interpretation of backslash escapes |
 | -E | Disable interpretation of backslash escapes (default) |
