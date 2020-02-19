@@ -83,6 +83,8 @@ This project is about writing UNIX shell.
 
 > unset
 
+> fc
+
 </details>
 
 <details>
@@ -108,3 +110,5 @@ This project is about writing UNIX shell.
 </details>
 
 **◦** Monitoring of all signals
+
+**◦** Complete management of the history
