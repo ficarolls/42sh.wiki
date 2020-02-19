@@ -91,6 +91,8 @@ This project is about writing UNIX shell.
 
 > hash
 
+> test
+
 </details>
 
 <details>
