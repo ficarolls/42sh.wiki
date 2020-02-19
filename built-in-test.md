@@ -22,3 +22,5 @@ test arg1 {-eq | -ne | -lt | -le | -ge} arg2
 ```
 test [!] expr
 ```
+
+### Options
