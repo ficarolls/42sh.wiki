@@ -7,6 +7,7 @@ This project is about writing UNIX shell.
 ## Functionality
 
 ◦ Prompt display.
+
 ◦ Run commands with their parameters and PATH monitoring.
 ◦ Error monitoring, without using erno, and return values of commands.
 ◦ Full edition of commands line
