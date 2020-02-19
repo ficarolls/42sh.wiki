@@ -13,8 +13,10 @@ This project is about writing UNIX shell.
 **◦** Error monitoring, without using erno, and return values of commands.
 
 **◦** Full edition of commands line
-
-**◦** Redirection and aggregation operators.
+<details>
+<summary>**◦** Redirection and aggregation operators.</summary>
+∗ >
+</details>
 
   ∗ >
 
