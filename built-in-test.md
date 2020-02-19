@@ -26,7 +26,7 @@ test [!] expr
 ### Options
 |        |        |
 | ------ | ------ |
-| Dropbox | [plugins/dropbox/README.md][PlDb] |
+| -a | Returns true if file exists. Does the same thing as -e. |
 | GitHub | [plugins/github/README.md][PlGh] |
 | Google Drive | [plugins/googledrive/README.md][PlGd] |
 | OneDrive | [plugins/onedrive/README.md][PlOd] |
