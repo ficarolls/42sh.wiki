@@ -48,4 +48,11 @@ This project is about writing UNIX shell.
 
 </details>
 
-**◦**  Logical operators
+<details>
+<summary> ◦ Logical operators</summary>
+
+> &&
+
+> ||
+
+</details>
