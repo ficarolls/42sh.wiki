@@ -18,16 +18,16 @@ This project is about writing UNIX shell.
 ∗ >
 
 ∗ >>
+
+∗ <
+
+∗ <<
+
+∗ >&
+
+∗ <&
+
 </details>
-
-
-  ∗ <
-
-  ∗ <<
-
-  ∗ >&
-
-  ∗ <&
 
 **◦** pipe |
 
