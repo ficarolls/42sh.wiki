@@ -89,6 +89,8 @@ This project is about writing UNIX shell.
 
 > unalias
 
+> hash
+
 </details>
 
 <details>
