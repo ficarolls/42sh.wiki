@@ -4,5 +4,6 @@ The following exit values shall be returned:
 
 0
 Successful completion.
-\n>0
+
+\>0
 An error occurred.
