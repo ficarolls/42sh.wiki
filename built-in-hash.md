@@ -1,0 +1,1 @@
+built-in hash to interact with hash table.
