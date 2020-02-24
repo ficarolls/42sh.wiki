@@ -3,3 +3,6 @@
 > [echo](https://github.com/fica99/42sh/wiki/built-in-echo)
 
 > [type](https://github.com/fica99/42sh/wiki/built-in-type)
+
+> [type](https://github.com/fica99/42sh/wiki/built-in-cd)
+
