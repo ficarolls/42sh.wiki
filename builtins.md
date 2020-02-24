@@ -10,4 +10,7 @@
 
 > [set, unset](https://github.com/fica99/42sh/wiki/built-in%60s-set,-unset)
 
+> [alias, unalias](https://github.com/fica99/42sh/wiki/built-in%60s-alias,-unalias)
+
+
 
