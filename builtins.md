@@ -1,5 +1,5 @@
 > [test](https://github.com/fica99/42sh/wiki/built-in-test)
 
-> [echo](https://github.com/fica99/42sh/wiki/echo)
+> [echo](https://github.com/fica99/42sh/wiki/built-in-echo)
 
-> [type](https://github.com/fica99/42sh/wiki/type)
+> [type](https://github.com/fica99/42sh/wiki/built-in-type)
