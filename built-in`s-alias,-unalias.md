@@ -6,11 +6,6 @@ The** alias** utility shall create or redefine alias definitions or write the va
 alias [alias-name[=string]...]
 ```
 
-```
-unalias alias-name...
-
-```
-
 ### Operands
 |        |        |
 | ------ | ------ |
