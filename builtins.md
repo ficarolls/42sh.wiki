@@ -6,3 +6,5 @@
 
 > [cd](https://github.com/fica99/42sh/wiki/built-in-cd)
 
+> [exit](https://github.com/fica99/42sh/wiki/built-in-exit)
+
