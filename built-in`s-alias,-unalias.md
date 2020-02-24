@@ -1,4 +1,4 @@
-The** alias** utility shall create or redefine alias definitions or write the values of existing alias definitions to standard output.
+The **alias** utility shall create or redefine alias definitions or write the values of existing alias definitions to standard output.
 
 ### Syntax
 
@@ -12,6 +12,7 @@ alias [alias-name[=string]...]
 | alias-name | Write the alias definition to standard output. |
 | alias-name=string | Assign the value of string to the alias alias-name. |
 |  | If no operands are given, all alias definitions shall be written to standard output. |
+
 
 The **unalias** utility shall remove the definition for each alias name specified. 
 
