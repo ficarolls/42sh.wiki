@@ -19,7 +19,6 @@ The **unalias** utility shall remove the definition for each alias name specifie
 
 ```
 unalias alias-name...
-
 ```
 
 ### Operands
