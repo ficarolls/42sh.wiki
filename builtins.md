@@ -12,5 +12,6 @@
 
 > [alias, unalias](https://github.com/fica99/42sh/wiki/built-in%60s-alias,-unalias)
 
+> [hash](https://github.com/fica99/42sh/wiki/built-in-hash)
 
-
+> [fc](https://github.com/fica99/42sh/wiki/built-in-fc)
