@@ -1,3 +1,3 @@
-[Home](https://github.com/fica99/42sh/wiki)
+[Home](https://github.com/ficarolls/42sh/wiki)
 
-[builtins](https://github.com/fica99/42sh/wiki/builtins)
+[builtins](https://github.com/ficarolls/42sh/wiki/builtins)

@@ -1,17 +1,17 @@
-> [test](https://github.com/fica99/42sh/wiki/built-in-test)
+> [test](https://github.com/ficarolls/42sh/wiki/built-in-test)
 
-> [echo](https://github.com/fica99/42sh/wiki/built-in-echo)
+> [echo](https://github.com/ficarolls/42sh/wiki/built-in-echo)
 
-> [type](https://github.com/fica99/42sh/wiki/built-in-type)
+> [type](https://github.com/ficarolls/42sh/wiki/built-in-type)
 
-> [cd](https://github.com/fica99/42sh/wiki/built-in-cd)
+> [cd](https://github.com/ficarolls/42sh/wiki/built-in-cd)
 
-> [exit](https://github.com/fica99/42sh/wiki/built-in-exit)
+> [exit](https://github.com/ficarolls/42sh/wiki/built-in-exit)
 
-> [set, unset](https://github.com/fica99/42sh/wiki/built-in%60s-set,-unset)
+> [set, unset](https://github.com/ficarolls/42sh/wiki/built-in%60s-set,-unset)
 
-> [alias, unalias](https://github.com/fica99/42sh/wiki/built-in%60s-alias,-unalias)
+> [alias, unalias](https://github.com/ficarolls/42sh/wiki/built-in%60s-alias,-unalias)
 
-> [hash](https://github.com/fica99/42sh/wiki/built-in-hash)
+> [hash](https://github.com/ficarolls/42sh/wiki/built-in-hash)
 
-> [fc](https://github.com/fica99/42sh/wiki/built-in-fc)
+> [fc](https://github.com/ficarolls/42sh/wiki/built-in-fc)
